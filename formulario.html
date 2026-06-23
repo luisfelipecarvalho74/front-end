@@ -1,0 +1,80 @@
+<html lang="pt-Br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="formulario-container">
+        <form>
+            <fieldset class="form">
+                <legend class="dados-pessoais">DADOS PESSOAIS</legend>
+                <div class="dados">
+                    <label for="nome">Nome</label>
+                    <input id="nome" type="text"> <br>
+                    <label for="endereco">Endereço</label>
+                    <input id="endereco" type="text"><br>
+                    <label for="cidade">Cidade</label>
+                    <input id="cidade" type="text"><br>
+                    <label for="estado">Estado</label>
+                    <div class="select">
+                        <select id="estado">
+                            <option>Rio de Janeiro</option> 
+                            <option>São Paulo</option>
+                            <option>Minas Gerais</option>
+                            <option>Espírito Santo</option>
+                            <option>Bahia</option>
+                        </select> 
+                    </div>
+                </div>
+            </fieldset>
+            <fieldset class="form">
+                <legend class= "dados-pessoais">DADOS PROFISSIONAIS</legend>
+
+                    <div class="dados">
+                        <label for="cargo">Natureza do Cargo</label>
+                        <div class="select">
+                            <select id="cargo">
+                                <option>Gerência</option>
+                                <option>Técnico</option>
+                                <option>Estágio</option>
+                                <option>Operacional</option>
+                            </select>
+                            <p></p>
+                        </div>
+                    </div>
+                        <div class="dados">
+                            <label>Área de Interesse:</label>
+                                <div class="lista-caixa">
+                                    <input type="checkbox" id="area">
+                                    <label for="area">Computação</label><br>
+                                    <input type="checkbox" id="area">
+                                    <label for="area">Biologia</label><br>
+                                    <input type="checkbox" id="area">
+                                    <label for="area">Meio Ambiente</label><br>
+                                    <input type="checkbox" id="area">
+                                    <label for="area">Engennharia</label><br>
+                                    <input type="checkbox" id="area">
+                                    <label for="area">História</label>
+                                </div>
+                        </div>
+                    
+                        <div class="dados">
+                            <label for="minicurricolo">Mini Currículo:</label>
+                            <textarea rows="3" cols="40"></textarea><br>
+                        </div>
+            </fieldset>
+            
+            <div class="button">
+                <button type="submit" class="button-submit">
+                    Enviar
+                </button>
+                <button type="reset" class="button-reset">
+                    Limpar
+                </button>
+            </div>
+        </form>   
+    </div>    
+</body>
+</html>
